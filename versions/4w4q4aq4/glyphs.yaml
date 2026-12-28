@@ -12,11 +12,13 @@ notes:
   - ２
   basis: provisional
   evidence:
+  - source: src-kanpo-19730412
+    locator: 2頁 本則 加える項
   - source: src-goshomei-s48-10
     locator: 2画像 本則 加える項
   verification:
     state: unverified
-    reason: 御署名原本の活字の幅を確定できない。官報と未照合（REB-05）。祝日法の版 jq7hf9nx の注記と同じく全角を仮置き。
+    reason: 官報情報検索サービスの印刷のスキャンと御署名原本では、縦組みの項番号の幅を確定できない。祝日法の版 jq7hf9nx の注記と同じく全角を仮置き。
 - id: g2
   node: 19730412-act-10/supplement/original/paragraph/1
   field: display
@@ -28,11 +30,13 @@ notes:
   - １
   basis: provisional
   evidence:
+  - source: src-kanpo-19730412
+    locator: 2頁 附則第一項の冒頭
   - source: src-goshomei-s48-10
     locator: 2画像 附則第一項の冒頭
   verification:
     state: unverified
-    reason: 御署名原本の活字の幅を確定できない。官報と未照合（REB-05）。祝日法の版 jq7hf9nx の注記と同じく全角を仮置き。
+    reason: 官報情報検索サービスの印刷のスキャンと御署名原本では、縦組みの項番号の幅を確定できない。祝日法の版 jq7hf9nx の注記と同じく全角を仮置き。
 - id: g3
   node: 19730412-act-10/supplement/original/paragraph/2
   field: display
@@ -44,11 +48,13 @@ notes:
   - ２
   basis: provisional
   evidence:
+  - source: src-kanpo-19730412
+    locator: 2頁 附則第二項の冒頭
   - source: src-goshomei-s48-10
     locator: 2画像 附則第二項の冒頭
   verification:
     state: unverified
-    reason: 御署名原本の活字の幅を確定できない。官報と未照合（REB-05）。祝日法の版 jq7hf9nx の注記と同じく全角を仮置き。
+    reason: 官報情報検索サービスの印刷のスキャンと御署名原本では、縦組みの項番号の幅を確定できない。祝日法の版 jq7hf9nx の注記と同じく全角を仮置き。
 - id: g4
   node: 19730412-act-10/supplement/original/paragraph/3
   field: display
@@ -60,11 +66,13 @@ notes:
   - ３
   basis: provisional
   evidence:
+  - source: src-kanpo-19730412
+    locator: 2頁 附則第三項の冒頭
   - source: src-goshomei-s48-10
     locator: 3画像 附則第三項の冒頭
   verification:
     state: unverified
-    reason: 御署名原本の活字の幅を確定できない。官報と未照合（REB-05）。祝日法の版 jq7hf9nx の注記と同じく全角を仮置き。
+    reason: 官報情報検索サービスの印刷のスキャンと御署名原本では、縦組みの項番号の幅を確定できない。祝日法の版 jq7hf9nx の注記と同じく全角を仮置き。
 - id: g5
   node: 19730412-act-10/supplement/original/paragraph/4
   field: display
@@ -76,11 +84,13 @@ notes:
   - ４
   basis: provisional
   evidence:
+  - source: src-kanpo-19730412
+    locator: 2頁 附則第四項の冒頭
   - source: src-goshomei-s48-10
     locator: 3画像 附則第四項の冒頭
   verification:
     state: unverified
-    reason: 御署名原本の活字の幅を確定できない。官報と未照合（REB-05）。祝日法の版 jq7hf9nx の注記と同じく全角を仮置き。
+    reason: 官報情報検索サービスの印刷のスキャンと御署名原本では、縦組みの項番号の幅を確定できない。祝日法の版 jq7hf9nx の注記と同じく全角を仮置き。
 - id: g6
   node: 19730412-act-10/supplement/original/paragraph/5
   field: display
@@ -92,11 +102,13 @@ notes:
   - ５
   basis: provisional
   evidence:
+  - source: src-kanpo-19730412
+    locator: 2頁 附則第五項の冒頭
   - source: src-goshomei-s48-10
     locator: 3画像 附則第五項の冒頭
   verification:
     state: unverified
-    reason: 御署名原本の活字の幅を確定できない。官報と未照合（REB-05）。祝日法の版 jq7hf9nx の注記と同じく全角を仮置き。
+    reason: 官報情報検索サービスの印刷のスキャンと御署名原本では、縦組みの項番号の幅を確定できない。祝日法の版 jq7hf9nx の注記と同じく全角を仮置き。
 - id: g7
   node: 19730412-act-10/main/paragraph/1/amendment/1/content/paragraph/2
   offset: 6
@@ -107,8 +119,10 @@ notes:
   - 祝
   basis: unifiedDefault
   evidence:
+  - source: src-kanpo-19730412
+    locator: 2頁 本則 加える項
   - source: src-goshomei-s48-10
     locator: 2画像 本則 加える項
   verification:
     state: unverified
-    reason: 御署名原本の画像を参照。官報と未照合（REB-05）。本文中のほかの「祝」も同じく統合漢字を置いた。
+    reason: 官報情報検索サービスの印刷のスキャンを参照。網点の印刷で細部の字体を確定できない。本文中のほかの「祝」も同じく統合漢字を置いた。
