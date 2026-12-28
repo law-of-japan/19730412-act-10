@@ -3,6 +3,11 @@ record:
   id: 19730412-act-10
   label: 昭和四十八年法律第十号
 sources:
+- id: src-kanpo-19730412
+  kind: promulgation
+  title: 官報 第13888号 昭和48年4月12日 2頁（官報情報検索サービスの印刷のスキャン。枚方市立中央図書館で2026年12月28日に印刷）
+  glyphPreservation: preserved
+  fixed: sha256:393f2fdb3867de2a4d2d841507a81644c5b9dd9649285f523b89477cb588b74e application/pdf 2頁目
 - id: src-goshomei-s48-10
   kind: promulgation
   title: 国民の祝日に関する法律の一部を改正する法律・御署名原本・昭和四十八年・第二巻・法律第一〇号（国立公文書館 御46243100）
@@ -23,18 +28,19 @@ revisions:
       raw: 昭和四十八年四月十二日
       precision: day
       evidence:
+      - source: src-kanpo-19730412
+        locator: 2頁 公布文の日付、欄外の発行日
       - source: src-goshomei-s48-10
         locator: 1画像 公布文の日付
       verification:
-        state: unverified
-        reason: 官報の発行日と未照合（REB-05）
+        state: confirmed
     calc:
       op: sameDay
     value: '1973-04-12'
     raw: この法律は、公布の日から施行する。
     evidence:
-    - source: src-goshomei-s48-10
-      locator: 2画像 附則第一項
+    - source: src-kanpo-19730412
+      locator: 2頁 附則第一項
     verification:
       state: confirmed
   applicability:
@@ -42,13 +48,15 @@ revisions:
   text:
     status: complete
     sources:
+    - source: src-kanpo-19730412
+      locator: 2頁 法律第十号（題名から附則まで）
     - source: src-goshomei-s48-10
       locator: 2画像 本則・附則第一項・第二項冒頭、3画像 附則第二項の続き〜第五項
     glyphCheck: unverified
     glyphNotes: versions/4w4q4aq4/glyphs.yaml
     correctionsSurveyed:
       state: unsurveyed
-      reason: 官報（昭和48年4月12日）を入手していない（REB-05）。官報正誤の調査は未実施。
+      reason: 本法の正誤は、官報情報検索サービスで「国民の祝日」と「正誤」を検索して見つからなかった（2026年12月28日、枚方市立中央図書館。利用者の報告）。検索の画面・記録を資料として保存していないので、surveyedとしない。
   status: active
 coverage:
   state: unconfirmed

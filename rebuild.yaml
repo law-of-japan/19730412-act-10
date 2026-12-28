@@ -5,12 +5,18 @@ legacy:
   repository: https://github.com/law-of-japan/19730412-act-10
   frozenAt: 1a66a7feb0b05a548455d5c4e489dd8376daed81
 sourceChecks:
+- source: src-kanpo-19730412
+  glyphPreservation: preserved
+  evidence:
+  - source: src-kanpo-19730412
+    locator: 2頁
+  note: 2026-12-28に枚方市立中央図書館で官報情報検索サービスから印刷した頁を、利用者がスキャンした画像を閲覧。本法の公布文・題名・本則・附則の全文を照合し、版の本文と字句が一致した。網点の印刷のため、細部の字体と項番号の幅は確定できない。同サービスで正誤を検索し、見つからなかった（利用者の報告）。
 - source: src-goshomei-s48-10
   glyphPreservation: preserved
   evidence:
   - source: src-goshomei-s48-10
     locator: 1〜5画像
-  note: 全5画像を閲覧。1画像は公布文、2・3画像は本則と附則全5項、4・5画像は国務大臣の副署だけで本文はない。官報（昭和48年4月12日）はインターネットで閲覧できる画像がなく、御署名原本を使用（REB-05）。字体の全照合は未了。
+  note: 全5画像を閲覧。1画像は公布文、2・3画像は本則と附則全5項、4・5画像は国務大臣の副署だけで本文はない。2026-12-28に官報（src-kanpo-19730412）を入手して照合し、本文の根拠を官報に改めた。字体の全照合は未了。
 mappings:
 - commit: 1a66a7feb0b05a548455d5c4e489dd8376daed81
   revisions:
